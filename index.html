@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>porfolio</title>
+    <script src="https://kit.fontawesome.com/f00cc7f2c8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+       
+        <div class="container">
+            <nav>
+                <img src="" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Service</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Frontend Developer</p>
+                <h1>
+                    Hi , I'm <span>Jyoti</span> <br>  Sharma from India
+                </h1>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- next div from first one -->
+     <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img id="pic" src="images/hbda.jpeg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit aspernatur dicta vero consequuntur? Aut incidunt sint cum quod voluptatum ex? Id voluptatum sapiente libero inventore aliquam quasi non itaque aliquid?</p>
+                    <div class="tab-titles">
+                       <p class="tab-links active-link"onclick="opentab(event,'skills')">Skills</p>
+                       <p class="tab-links"onclick="opentab(event,'experience')">Experience</p>
+                       <p class="tab-links"onclick="opentab(event,'education')">Education</p>
+                    </div>
+                   
+                   <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>HTML</span><br>Designing web/App interface
+                            </li>
+                            <li><span>Frontend Developer</span><br>Designing web/App interface
+                            </li>
+                            <li><span>Frontend Developer</span><br>Designing web/Appinterface</li>
+                        </ul>
+                    </div>
+                    <!-- second  -->
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>css</span><br>Designing web/App interface
+                            </li>
+                            <li><span>Frontend Developer</span><br>Designing web/App interface
+                            </li>
+                            <li><span>Frontend Developer</span><br>Designing web/Appinterface</li>
+                        </ul>
+                    </div>
+                    <!-- third -->
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>javascript</span><br>Designing web/App interface
+                            </li>
+                            <li><span>Frontend Developer</span><br>Designing web/App interface
+                            </li>
+                            <li><span>Frontend Developer</span><br>Designing web/Appinterface</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+     <!-- -------services------- -->
+      <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Developer</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur pariatur assumenda, ducimus iusto deleniti impedit ullam cum! Non, aspernatur vero.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                 <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>Web Developer</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur pariatur assumenda, ducimus iusto deleniti impedit ullam cum! Non, aspernatur vero.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                 <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>Web Developer</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur pariatur assumenda, ducimus iusto deleniti impedit ullam cum! Non, aspernatur vero.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+      </div>
+      <!---------porfolio-------- -->
+      <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/electronic.jpg">
+                    <div class="layer">
+                        <h3>Social media app</h3>
+                        <p>The app connects you the talented people around the world
+                            Download it from play store
+                        </p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="images/electronic.jpg">
+                    <div class="layer">
+                        <h3>Social media app</h3>
+                        <p>The app connects you the talented people around the world
+                            Download it from play store
+                        </p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                
+                    </div>
+                </div>
+                  <div class="work">
+                    <img src="images/electronic.jpg">
+                    <div class="layer">
+                        <h3>Social media app</h3>
+                        <p>The app connects you the talented people around the world
+                            Download it from play store
+                        </p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">see more</a>
+        </div>
+      </div>
+      <!-- -------contact---------- -->
+
+     <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>jyotisharma131561@gmail.com</p>
+                    <p><i class="fa-solid fa-phone-volume"></i>6260125003</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <!-------downloading problem -->
+                    <a href="images/JYOTI_SHARMA_2025 (3).pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+
+
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>copyright with jyoti sharma<i class="fa-solid fa-heart"></i></p>
+        </div>
+       </div>
+    <script src="script.js"></script>
+</body>
+</html>
